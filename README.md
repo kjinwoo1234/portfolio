@@ -1,5 +1,5 @@
 > [sbs게임아카데미 학습자료](https://github.com/kjinwoo1234/SBSGameAcademy_EducationDocs/tree/master) 예제 레포입니다.
-> 
+
 # 김철수 · 게임 클라이언트 프로그래머 지망
 
 손에 잡히는 전투 감각을 만드는 데 관심이 많습니다. 패링 판정과 보스 패턴을 직접 만들며 Unity와 C#을 익혔습니다.
